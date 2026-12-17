@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420">
+<rect width="720" height="420" fill="#06170f"/>
+<text x="36" y="52" fill="#2ee6a8" font-family="sans-serif" font-size="27" font-weight="700">ARA 1165 - Caregiver Companion (demo)</text>
+<text x="36" y="120" fill="#f4f6fb" font-family="sans-serif" font-size="19">Care</text>
+<rect x="190" y="96" width="250" height="34" rx="10" fill="#2ee6a8"/>
+<text x="452" y="120" fill="#8be04e" font-family="sans-serif" font-size="19">50%</text>
+<text x="36" y="196" fill="#f4f6fb" font-family="sans-serif" font-size="19">Breaks</text>
+<rect x="190" y="172" width="165" height="34" rx="10" fill="#2ee6a8"/>
+<text x="367" y="196" fill="#8be04e" font-family="sans-serif" font-size="19">33%</text>
+<text x="36" y="272" fill="#f4f6fb" font-family="sans-serif" font-size="19">Sleep</text>
+<rect x="190" y="248" width="345" height="34" rx="10" fill="#2ee6a8"/>
+<text x="547" y="272" fill="#8be04e" font-family="sans-serif" font-size="19">69%</text>
+<text x="36" y="348" fill="#f4f6fb" font-family="sans-serif" font-size="19">Balance</text>
+<rect x="190" y="324" width="400" height="34" rx="10" fill="#2ee6a8"/>
+<text x="602" y="348" fill="#8be04e" font-family="sans-serif" font-size="19">80%</text>
+</svg>
